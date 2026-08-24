@@ -1,0 +1,18 @@
+{
+  "name": "imobiliaria-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRM Imobiliário completo - gestão de leads, imóveis, proprietários, locação e comissões",
+  "scripts": {
+    "dev": "bash start.sh",
+    "dev:server": "node server/src/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "node server/src/seed.js",
+    "seed:photos": "node server/src/seed-photos.js",
+    "reset": "node server/src/reset.js",
+    "test:api": "bash scripts/test-api.sh"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
